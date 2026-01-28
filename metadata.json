@@ -1,0 +1,9 @@
+
+{
+  "name": "Pilar Bangunan - Premium Company Profile",
+  "description": "Website profil perusahaan konstruksi modern dengan fitur responsif penuh, paralaks, dan asisten AI terintegrasi.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
